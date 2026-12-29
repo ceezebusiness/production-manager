@@ -1,6 +1,6 @@
 # Production Manager
 
-A Windows program by Skill Wave Media for running live esports tournaments with vMix. The producer sets up the event, players, matches, map picks, sponsors and screen text in one place, and the program sends them to the vMix titles. It never goes live, records or changes scenes by itself.
+A Windows program by Skill Wave Media for running live esports tournaments with vMix. The producer sets up the event, players, matches, map picks, sponsors and screen text in one place, and the program sends them to the vMix titles. It can start the stream in vMix, only after you confirm. It never changes scenes by itself.
 
 **Download:** [the newest version](https://github.com/ceezebusiness/production-manager/releases/latest). Choose the file that starts with `Production-Manager-Setup`. You can ignore the other files.
 
