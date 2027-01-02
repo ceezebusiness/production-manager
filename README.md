@@ -18,12 +18,12 @@ You need a Windows PC, internet, vMix with its own licence, and a company Google
 
 ## Sign in
 
-1. Open **Production Manager**. The version is under the logo.
-2. Sign in with your company Google account and choose the event.
+1. Open **Production Manager**. The version is under Settings, About.
+2. Sign in with Google and choose the event in the window that opens. Use your company account, or the email an admin added.
 
 ## Start
 
-1. Press **Start vMix** at the top right and wait for **Connected to vMix**.
+1. Press **Start vMix** at the top right and wait until it says vMix, connected.
 2. In vMix, check that the titles, fonts and logos look right. Play every video once.
 3. In Production Manager, check that the vMix picture is live. Stop it, then start it again.
 
